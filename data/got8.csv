@@ -1,0 +1,893 @@
+name,allegiance,season,episode,location,killer,killers_house,method,death_no
+Greyjoy Soldier,House Greyjoy,8,1,The Narrow Sea,Theon Greyjoy,House Greyjoy,Arrow,1333
+Greyjoy Soldier,House Greyjoy,8,1,The Narrow Sea,Theon Greyjoy,House Greyjoy,Arrow,1334
+Greyjoy Soldier,House Greyjoy,8,1,The Narrow Sea,Theon Greyjoy,House Greyjoy,Arrow,1335
+Greyjoy Soldier,House Greyjoy,8,1,The Narrow Sea,Theon Greyjoy,House Greyjoy,Arrow,1336
+Greyjoy Soldier,House Greyjoy,8,1,The Narrow Sea,Theon Greyjoy,House Greyjoy,Arrow,1337
+Greyjoy Soldier,House Greyjoy,8,1,The Narrow Sea,Theon Greyjoy,House Greyjoy,Axe,1338
+Ned Umber,House Umber,8,2,Last Hearth,Night King,White Walkers,Steak,1339
+Unsullied,House Targaryen,8,3,Winterfell,Wight,White Walkers,Sword,1340
+Unsullied,House Targaryen,8,3,Winterfell,Wight,White Walkers,Sword,1341
+Unsullied,House Targaryen,8,3,Winterfell,Wight,White Walkers,Knife,1342
+Stark Soldier,House Stark,8,3,Winterfell,Wight,White Walkers,Sword,1343
+Stark Soldier,House Stark,8,3,Winterfell,Wight,White Walkers,Teeth,1344
+Eddison Tollett,Night's Watch,8,3,Winterfell,Wight,White Walkers,Sword,1345
+Unsullied,House Targaryen,8,3,Winterfell,Wight,White Walkers,Sword,1346
+Unsullied,House Targaryen,8,3,Winterfell,Wight,White Walkers,Sword,1347
+Unsullied,House Targaryen,8,3,Winterfell,Wight,White Walkers,Sword,1348
+Unsullied,House Targaryen,8,3,Winterfell,Wight,White Walkers,Sword,1349
+Night's Watch brother,Night's Watch,8,3,Winterfell,Wight,White Walkers,Teeth,1350
+Night's Watch brother,Night's Watch,8,3,Winterfell,Wight,White Walkers,Sword,1351
+Night's Watch brother,Night's Watch,8,3,Winterfell,Wight,White Walkers,Teeth,1352
+Night's Watch brother,Night's Watch,8,3,Winterfell,Wight,White Walkers,Sword,1353
+Stark Soldier,House Stark,8,3,Winterfell,Wight,White Walkers,Sword,1354
+Stark Soldier,House Stark,8,3,Winterfell,Wight,White Walkers,Sword,1355
+Stark Soldier,House Stark,8,3,Winterfell,Wight,White Walkers,Sword,1356
+Stark Soldier,House Stark,8,3,Winterfell,Wight,White Walkers,Sword,1357
+Stark Soldier,House Stark,8,3,Winterfell,Wight,White Walkers,Sword,1358
+Night's Watch brother,Night's Watch,8,3,Winterfell,Wight,White Walkers,Knife,1359
+Mormont Soldier,House Mormont,8,3,Winterfell,Giant Wight,White Walkers,Club,1360
+Mormont Soldier,House Mormont,8,3,Winterfell,Giant Wight,White Walkers,Club,1361
+Mormont Soldier,House Mormont,8,3,Winterfell,Giant Wight,White Walkers,Club,1362
+Mormont Soldier,House Mormont,8,3,Winterfell,Giant Wight,White Walkers,Club,1363
+Mormont Soldier,House Mormont,8,3,Winterfell,Giant Wight,White Walkers,Club,1364
+Mormont Soldier,House Mormont,8,3,Winterfell,Giant Wight,White Walkers,Club,1365
+Mormont Soldier,House Mormont,8,3,Winterfell,Giant Wight,White Walkers,Club,1366
+Lyanna Mormont,House Mormont,8,3,Winterfell,Giant Wight,White Walkers,Hands,1367
+Giant Wight,White Walkers,8,3,Winterfell,Lyanna Mormont,House Mormont,Knife,1368
+Beric Dondarrion,Brotherhood Without Banners,8,3,Winterfell,Wight,White Walkers,Knife,1369
+Peasant,Smallfolk,8,3,Winterfell,Wight,White Walkers,Teeth,1370
+Peasant,Smallfolk,8,3,Winterfell,Wight,White Walkers,Teeth,1371
+Jorah Mormont,House Targaryen,8,3,Winterfell,Wight,White Walkers,Sword,1372
+Night King,White Walkers,8,3,Winterfell,Arya Stark,House Stark,Knife,1373
+"Melisandre ""the Red Woman"" of Asshai",Lord of Light,8,3,Winterfell,"Melisandre ""the Red Woman"" of Asshai",Lord of Light,Old Age,1374
+Rhaegal,House Targaryen,8,4,Dragonstone,Euron Greyjoy,House Greyjoy,Giant arrow,1375
+Unsullied,House Targaryen,8,4,Dragonstone,Greyjoy Soldier,House Greyjoy,Giant arrow,1376
+Unsullied,House Targaryen,8,4,Dragonstone,Greyjoy Soldier,House Greyjoy,Giant arrow,1377
+Unsullied,House Targaryen,8,4,Dragonstone,Greyjoy Soldier,House Greyjoy,Giant arrow,1378
+Missandei,House Targaryen,8,4,King's Landing,"Gregor ""the Mountain"" Clegane",House Lannister,Sword,1379
+Varys,House Targaryen,8,5,Dragonstone,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1380
+Greyjoy Soldier,House Greyjoy,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1381
+Greyjoy Soldier,House Greyjoy,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1382
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1383
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1384
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1385
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1386
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1387
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1388
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1389
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1390
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1391
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1392
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1393
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1394
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1395
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1396
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1397
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1398
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1399
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1400
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1401
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1402
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1403
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1404
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1405
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1406
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1407
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1408
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1409
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1410
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1411
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1412
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1413
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1414
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1415
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1416
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1417
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1418
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1419
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1420
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1421
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1422
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1423
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1424
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1425
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1426
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1427
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1428
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1429
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1430
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1431
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1432
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1433
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1434
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1435
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1436
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1437
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1438
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1439
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1440
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1441
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1442
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1443
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1444
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1445
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1446
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1447
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1448
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1449
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1450
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1451
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1452
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1453
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1454
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1455
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1456
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1457
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1458
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1459
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1460
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1461
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1462
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1463
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1464
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1465
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1466
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1467
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1468
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1469
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1470
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1471
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1472
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1473
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1474
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1475
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1476
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1477
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1478
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1479
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1480
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1481
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1482
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1483
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1484
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1485
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1486
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1487
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1488
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1489
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1490
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1491
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1492
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1493
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1494
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1495
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1496
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1497
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1498
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1499
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1500
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1501
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1502
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1503
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1504
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1505
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1506
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1507
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1508
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1509
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1510
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1511
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1512
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1513
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1514
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1515
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1516
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1517
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1518
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1519
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1520
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1521
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1522
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1523
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1524
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1525
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1526
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1527
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1528
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1529
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1530
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1531
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1532
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1533
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1534
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1535
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1536
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1537
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1538
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1539
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1540
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1541
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1542
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1543
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1544
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1545
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1546
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1547
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1548
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1549
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1550
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1551
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1552
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1553
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1554
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1555
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1556
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1557
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1558
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1559
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1560
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1561
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1562
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1563
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1564
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1565
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1566
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1567
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1568
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1569
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1570
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1571
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1572
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1573
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1574
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1575
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1576
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1577
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1578
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1579
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1580
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1581
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1582
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1583
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1584
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1585
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1586
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1587
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1588
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1589
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1590
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1591
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1592
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1593
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1594
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1595
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1596
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1597
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1598
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1599
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1600
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1601
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1602
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1603
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1604
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1605
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1606
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1607
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1608
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1609
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1610
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1611
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1612
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1613
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1614
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1615
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1616
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1617
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1618
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1619
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1620
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1621
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1622
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1623
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1624
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1625
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1626
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1627
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1628
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1629
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1630
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1631
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1632
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1633
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1634
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1635
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1636
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1637
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1638
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1639
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1640
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1641
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1642
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1643
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1644
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1645
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1646
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1647
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1648
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1649
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1650
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1651
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1652
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1653
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1654
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1655
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1656
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1657
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1658
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1659
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1660
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1661
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1662
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1663
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1664
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1665
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1666
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1667
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1668
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1669
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1670
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1671
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1672
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1673
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1674
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1675
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1676
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1677
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1678
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1679
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1680
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1681
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1682
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1683
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1684
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1685
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1686
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1687
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1688
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1689
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1690
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1691
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1692
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1693
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1694
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1695
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1696
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1697
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1698
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1699
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1700
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1701
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1702
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1703
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1704
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1705
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1706
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1707
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1708
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1709
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1710
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1711
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1712
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1713
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1714
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1715
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1716
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1717
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1718
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1719
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1720
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1721
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1722
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1723
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1724
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1725
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1726
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1727
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1728
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1729
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1730
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1731
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1732
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1733
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1734
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1735
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1736
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1737
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1738
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1739
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1740
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1741
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1742
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1743
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1744
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1745
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1746
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1747
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1748
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1749
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1750
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1751
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1752
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1753
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1754
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1755
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1756
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1757
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1758
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1759
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1760
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1761
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1762
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1763
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1764
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1765
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1766
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1767
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1768
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1769
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1770
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1771
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1772
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1773
+Golden Company horse,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1774
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1775
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1776
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1777
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1778
+Golden Company soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1779
+Harry Strickland,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,1780
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1781
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1782
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1783
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1784
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1785
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1786
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1787
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1788
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1789
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1790
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1791
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1792
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1793
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1794
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1795
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1796
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1797
+Lannister soldier,House Lannister,8,5,King's Landing,Dothraki man,House Targaryen,Arakh,1798
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,1799
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,1800
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,1801
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,1802
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,1803
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,1804
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,1805
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1806
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1807
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1808
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1809
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1810
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1811
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1812
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1813
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1814
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1815
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1816
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1817
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1818
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1819
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1820
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1821
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1822
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1823
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1824
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1825
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1826
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1827
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1828
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1829
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1830
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1831
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1832
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1833
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1834
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1835
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1836
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1837
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1838
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1839
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1840
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1841
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1842
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1843
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1844
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1845
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1846
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1847
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1848
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1849
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1850
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1851
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1852
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1853
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1854
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1855
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1856
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1857
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1858
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1859
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1860
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1861
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1862
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1863
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1864
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1865
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1866
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1867
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1868
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1869
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1870
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1871
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1872
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1873
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1874
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1875
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1876
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1877
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1878
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1879
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1880
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1881
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1882
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1883
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1884
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1885
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1886
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1887
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1888
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1889
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1890
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1891
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1892
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1893
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1894
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1895
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1896
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1897
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1898
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1899
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1900
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1901
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1902
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1903
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1904
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1905
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1906
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1907
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1908
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1909
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1910
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1911
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1912
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1913
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1914
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1915
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1916
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1917
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1918
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1919
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1920
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1921
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1922
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1923
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1924
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1925
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1926
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1927
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1928
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1929
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1930
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1931
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1932
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1933
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1934
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1935
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1936
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1937
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1938
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1939
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1940
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1941
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1942
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1943
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1944
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1945
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1946
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1947
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1948
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1949
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1950
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1951
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1952
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1953
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1954
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1955
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1956
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1957
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1958
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1959
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1960
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1961
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1962
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1963
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1964
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1965
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1966
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1967
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1968
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1969
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1970
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1971
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1972
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1973
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1974
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1975
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1976
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1977
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1978
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1979
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1980
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1981
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1982
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1983
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1984
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1985
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1986
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1987
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1988
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1989
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1990
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1991
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1992
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1993
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1994
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1995
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1996
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1997
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1998
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),1999
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2000
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2001
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2002
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2003
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2004
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2005
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2006
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2007
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2008
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2009
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2010
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2011
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2012
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2013
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2014
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2015
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2016
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2017
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2018
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2019
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2020
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2021
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2022
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2023
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2024
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2025
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2026
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2027
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2028
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2029
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2030
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2031
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,2032
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Axe,2033
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2034
+Lannister soldier,House Lannister,8,5,King's Landing,Jon Snow,House Stark,Sword,2035
+Lannister soldier,House Lannister,8,5,King's Landing,Jon Snow,House Stark,Sword,2036
+Lannister soldier,House Lannister,8,5,King's Landing,Jon Snow,House Stark,Sword,2037
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Axe,2038
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Axe,2039
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2040
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2041
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2042
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2043
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2044
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2045
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,2046
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,2047
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,2048
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Axe,2049
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2050
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2051
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2052
+Lannister soldier,House Lannister,8,5,King's Landing,Grey Worm,House Targaryen,Spear,2053
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2054
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2055
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2056
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2057
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2058
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2059
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2060
+Lannister soldier,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2061
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2062
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2063
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2064
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2065
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2066
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2067
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2068
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2069
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2070
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2071
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2072
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2073
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2074
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2075
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2076
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2077
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2078
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2079
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2080
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2081
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2082
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2083
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2084
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2085
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2086
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2087
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2088
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2089
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2090
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2091
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2092
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2093
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2094
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2095
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2096
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2097
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2098
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2099
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2100
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2101
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2102
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2103
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2104
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2105
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2106
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2107
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2108
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2109
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2110
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2111
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2112
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2113
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2114
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2115
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2116
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2117
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2118
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2119
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2120
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2121
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2122
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2123
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2124
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2125
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2126
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2127
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2128
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2129
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2130
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2131
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2132
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2133
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2134
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2135
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2136
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2137
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2138
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2139
+Lannister soldier,House Lannister,8,5,King's Landing,Unsullied,House Targaryen,Spear,2140
+Lannister soldier,House Lannister,8,5,King's Landing,Jon Snow,House Stark,Sword,2141
+Lannister soldier,House Lannister,8,5,King's Landing,Jon Snow,House Stark,Sword,2142
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,2143
+Lannister soldier,House Lannister,8,5,King's Landing,Stark Soldier,House Stark,Sword,2144
+King's Landing Citizen,,8,5,King's Landing,Stark Soldier,House Stark,Sword,2145
+King's Landing Citizen,,8,5,King's Landing,Stark Soldier,House Stark,Sword,2146
+King's Landing Citizen,,8,5,King's Landing,Stark Soldier,House Stark,Sword,2147
+King's Landing Citizen,,8,5,King's Landing,Stark Soldier,House Stark,Sword,2148
+King's Landing Citizen,,8,5,King's Landing,Stark Soldier,House Stark,Sword,2149
+King's Landing Citizen,,8,5,King's Landing,Stark Soldier,House Stark,Sword,2150
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2151
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2152
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2153
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2154
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2155
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2156
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2157
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2158
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2159
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2160
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2161
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2162
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2163
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2164
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2165
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2166
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2167
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2168
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2169
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2170
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2171
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2172
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2173
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2174
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2175
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2176
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2177
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2178
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2179
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2180
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2181
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2182
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2183
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2184
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2185
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2186
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2187
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2188
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2189
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2190
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2191
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2192
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2193
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2194
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2195
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2196
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2197
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2198
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2199
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2200
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2201
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2202
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2203
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2204
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2205
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2206
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2207
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2208
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2209
+King's Landing Citizen,,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Dragonfire (Dragon),2210
+Lannister soldier,House Lannister,8,5,King's Landing,Jon Snow,House Stark,Sword,2211
+Lannister soldier,House Lannister,8,5,King's Landing,Jon Snow,House Stark,Sword,2212
+Stark Soldier,House Stark,8,5,King's Landing,Jon Snow,House Stark,Sword,2213
+Euron Greyjoy,House Greyjoy,8,5,King's Landing,Jaime Lannister,House Lannister,Sword,2214
+Lannister soldier,House Lannister,8,5,King's Landing,"Sandor ""the Hound"" Clegane",House Clegane,Sword,2215
+Lannister soldier,House Lannister,8,5,King's Landing,"Sandor ""the Hound"" Clegane",House Clegane,Sword,2216
+Lannister soldier,House Lannister,8,5,King's Landing,"Sandor ""the Hound"" Clegane",House Clegane,Sword,2217
+Lannister soldier,House Lannister,8,5,King's Landing,"Sandor ""the Hound"" Clegane",House Clegane,Sword,2218
+Qyburn,House Lannister,8,5,King's Landing,"Gregor ""the Mountain"" Clegane",House Lannister,Hands,2219
+"Gregor ""the Mountain"" Clegane",House Lannister,8,5,King's Landing,"Sandor ""the Hound"" Clegane",House Clegane,Dragonfire (Dragon),2220
+"Sandor ""the Hound"" Clegane",House Lannister,8,5,King's Landing,"Sandor ""the Hound"" Clegane",House Clegane,Dragonfire (Dragon),2221
+Jaime Lannister,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Rubble,2222
+Cersei Lannister,House Lannister,8,5,King's Landing,Daenerys Targaryen,House Targaryen,Rubble,2223
+Daenerys Targaryen,House Targaryen,8,6,King's Landing,Jon Snow,House Stark,Knife,2224
